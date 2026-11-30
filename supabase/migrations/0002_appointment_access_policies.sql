@@ -158,7 +158,15 @@ grant select on table
 to authenticated;
 
 grant insert on table public.appointments to authenticated;
-grant update on table public.appointments to authenticated;
+-- Keep appointment identity, client ownership, and creator immutable.
+grant update (
+  appointment_type,
+  starts_at,
+  ends_at,
+  location_label,
+  instructions,
+  status
+) on table public.appointments to authenticated;
 
 -- Clients may submit an acknowledgment, but cannot choose its
 -- generated ID or timestamp.
