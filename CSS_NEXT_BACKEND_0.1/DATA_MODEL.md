@@ -1,11 +1,10 @@
-
 # CSS NEXT — Data Model 0.1
 
-**Project:** CSS NEXT  
-**Environment:** Development only  
-**Database:** Supabase PostgreSQL  
-**Branch:** css-next  
-**Data:** Fictional demonstration data only
+**Project:** CSS NEXT
+**Environment:** Development only
+**Database:** Supabase PostgreSQL
+**Branch:** css-next
+**Data classification:** Fictional demonstration data only
 
 ## 1. Purpose
 
@@ -45,7 +44,7 @@ Proposed fields:
 - id
 - user_id
 - role
-- department
+- division_id
 - is_active
 - created_at
 
@@ -64,7 +63,7 @@ Stores the client profile used by CSS.
 Proposed fields:
 - id
 - display_name
-- client_reference
+- demo_reference
 - is_active
 - created_at
 - updated_at
@@ -92,6 +91,7 @@ Proposed fields:
 - id
 - staff_user_id
 - client_id
+- assignment_type
 - assigned_at
 - ended_at
 - is_active
@@ -109,7 +109,7 @@ Proposed fields:
 - appointment_type
 - starts_at
 - ends_at
-- location
+- location_label
 - instructions
 - status
 - created_at
@@ -152,7 +152,7 @@ Proposed fields:
 - appointment_id
 - actor_user_id
 - event_type
-- event_details
+- event_payload
 - created_at
 
 Initial event types:
@@ -173,6 +173,7 @@ Application users must not be able to alter or delete historical audit events.
 - One appointment may have acknowledgment records.
 - One appointment may have multiple historical events.
 - Client authentication is connected through client_user_links.
+- Staff role assignments are maintained separately from client-editable profile information.
 
 ## 4. Security Requirements
 
