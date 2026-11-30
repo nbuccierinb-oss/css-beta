@@ -1,0 +1,89 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#14243d">
+<title>CSS NEXT — Client Experience 0.1</title>
+<style>
+:root{--navy:#14243d;--navy2:#203b60;--blue:#3978d6;--ink:#1c2940;--muted:#69778d;--line:#e5eaf1;--bg:#f4f7fb;--white:#fff;--green:#16845b;--gold:#b7791f;--softblue:#edf4ff;--softgreen:#eaf7f0;--softgold:#fff6e6}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--ink);font:15px/1.5 Inter,ui-sans-serif,system-ui,-apple-system,Segoe UI,sans-serif}button{font:inherit;cursor:pointer}.demo-banner{background:#fff6e6;border-bottom:1px solid #efd9ad;color:#765018;text-align:center;padding:8px 14px;font-size:12px;font-weight:700}.layout{min-height:100vh;display:grid;grid-template-columns:240px 1fr}.sidebar{background:var(--navy);color:#eaf0f8;padding:25px 18px;display:flex;flex-direction:column}.brand{display:flex;align-items:center;gap:11px;font-weight:850;letter-spacing:.08em;margin:0 8px 34px}.brandmark{height:39px;width:39px;border:1px solid #7696bf;border-radius:12px;display:grid;place-items:center;font-size:20px}.side-note{margin-top:auto;border-top:1px solid #344966;padding:17px 8px;color:#b9c8dc;font-size:12px}.nav-label{color:#8ea3c1;font-size:10px;letter-spacing:.16em;margin:0 10px 9px}.nav{border:0;background:transparent;color:#dce6f4;text-align:left;width:100%;padding:11px 12px;border-radius:10px;margin:3px 0;font-weight:650}.nav:hover,.nav.active{background:#2b456a;color:#fff}.main{min-width:0}.topbar{background:#fff;border-bottom:1px solid var(--line);padding:15px 30px;display:flex;justify-content:space-between;align-items:center;gap:14px}.topbar small{color:var(--muted)}.profile{display:flex;align-items:center;gap:10px}.avatar{width:38px;height:38px;border-radius:50%;display:grid;place-items:center;background:#dce9fb;color:#285b9f;font-weight:800}.profile small{display:block}.content{max-width:1180px;padding:30px;margin:auto}.welcome{display:flex;justify-content:space-between;align-items:flex-start;gap:18px;margin-bottom:22px}.eyebrow{color:var(--blue);font-size:11px;font-weight:850;letter-spacing:.15em}.welcome h1{font-size:30px;letter-spacing:-.04em;margin:4px 0}.welcome p{margin:0;color:var(--muted)}.phase{background:var(--softblue);border:1px solid #d9e7fb;border-radius:13px;padding:11px 14px;color:#2b5795;font-size:12px;font-weight:800}.grid{display:grid;grid-template-columns:1.35fr .85fr;gap:16px}.card{background:#fff;border:1px solid var(--line);border-radius:16px;padding:19px;box-shadow:0 3px 12px #182c4806}.card h2{font-size:16px;margin:0 0 4px;letter-spacing:-.02em}.muted{color:var(--muted)}.card-head{display:flex;justify-content:space-between;align-items:center;gap:10px;margin-bottom:14px}.linkbtn{border:0;background:transparent;color:var(--blue);font-weight:750;font-size:12px;padding:4px}.appointment{display:flex;gap:14px;align-items:center;border:1px solid var(--line);border-radius:13px;padding:14px;margin-top:13px}.datebox{width:55px;min-width:55px;border-radius:11px;background:var(--softblue);color:#2d5d9f;text-align:center;padding:7px 4px}.datebox b{display:block;font-size:21px;line-height:1.2}.datebox small{font-size:10px;font-weight:850;letter-spacing:.08em}.appointment-info{min-width:0;flex:1}.appointment-info b{display:block}.appointment-info small{color:var(--muted)}.tag{display:inline-block;background:var(--softgreen);color:var(--green);padding:4px 8px;border-radius:30px;font-size:10px;font-weight:800}.goal{margin-top:13px}.goal-top{display:flex;justify-content:space-between;gap:10px;font-size:13px}.bar{height:8px;background:#edf0f5;border-radius:20px;overflow:hidden;margin-top:8px}.bar span{display:block;height:100%;background:#3d86d7;border-radius:20px}.quick{display:grid;grid-template-columns:repeat(3,1fr);gap:11px;margin-top:16px}.quick button{background:#fff;border:1px solid var(--line);border-radius:13px;padding:15px 10px;text-align:left;color:var(--ink)}.quick button:hover{border-color:#9dbce8;background:#fbfdff}.quick .ico{font-size:21px;display:block;margin-bottom:7px}.quick b{display:block;font-size:12px}.quick small{color:var(--muted);font-size:11px}.reminder{background:var(--softgold);border:1px solid #f0dfbd;color:#765018;border-radius:13px;padding:14px;font-size:13px;margin-top:13px}.resource{display:flex;gap:12px;padding:12px 0;border-bottom:1px solid var(--line)}.resource:last-child{border:0}.resource-icon{width:38px;height:38px;display:grid;place-items:center;border-radius:10px;background:#f0f4fa;font-size:18px}.resource b{display:block;font-size:13px}.resource small{color:var(--muted)}.page{display:none}.page.active{display:block}.simple-list{display:grid;gap:12px}.simple-row{background:#fff;border:1px solid var(--line);border-radius:13px;padding:15px;display:flex;align-items:center;gap:13px}.simple-row .grow{flex:1}.simple-row b{display:block}.simple-row small{color:var(--muted)}.action{border:0;border-radius:9px;background:var(--navy);color:#fff;padding:9px 13px;font-size:12px;font-weight:750}.action.secondary{background:#eef3fa;color:#284a78}.goal-card{margin-bottom:13px}.goal-card p{margin:5px 0;color:var(--muted);font-size:13px}.resource-card{margin-bottom:12px}.empty-note{color:var(--muted);font-size:13px}.footer{text-align:center;color:#8a96a8;font-size:11px;padding:28px 0 12px}
+@media(max-width:850px){.layout{grid-template-columns:1fr}.sidebar{padding:12px 14px}.brand{margin:0 5px 10px}.nav-label,.side-note{display:none}.nav{display:inline-block;width:auto;padding:9px 11px;margin:0 2px}.topbar{padding:12px 18px}.content{padding:20px}.grid{grid-template-columns:1fr}.welcome{flex-direction:column}.phase{align-self:flex-start}}
+@media(max-width:520px){.quick{grid-template-columns:1fr 1fr}.quick button:last-child{grid-column:span 2}.topbar{align-items:flex-start}.profile .profile-text{display:none}.welcome h1{font-size:26px}.card{padding:16px}.appointment{align-items:flex-start}.appointment .tag{display:none}}
+</style>
+</head>
+<body>
+<div class="demo-banner">DEMONSTRATION ONLY · FICTIONAL CLIENT DATA · NOT CONNECTED TO A LIVE CASE SYSTEM</div>
+<div class="layout">
+<aside class="sidebar">
+ <div class="brand"><div class="brandmark">✦</div><span>CSS NEXT</span></div>
+ <div class="nav-label">MY SPACE</div>
+ <button class="nav active" data-page="home">⌂ &nbsp; Home</button>
+ <button class="nav" data-page="calendar">▦ &nbsp; My calendar</button>
+ <button class="nav" data-page="progress">↗ &nbsp; My progress</button>
+ <button class="nav" data-page="resources">♡ &nbsp; Resources</button>
+ <button class="nav" data-page="reminders">◷ &nbsp; Reminders</button>
+ <div class="side-note">Your next step matters.<br><br><b>CSS NEXT Client Experience 0.1</b><br>Sample agency · Demo account</div>
+</aside>
+<main class="main">
+ <header class="topbar"><div><b>My Client Space</b><br><small>DeKalb County · Sample Agency</small></div><div class="profile"><div class="avatar">AR</div><div class="profile-text"><b>Alex Rivera</b><small>Demo client</small></div></div></header>
+ <div class="content">
+  <section class="page active" id="home">
+   <div class="welcome"><div><div class="eyebrow">MONDAY · NOVEMBER 30, 2026</div><h1>Welcome back, Alex.</h1><p>Small steps add up. Here's what is coming up for you.</p></div><div class="phase">PHASE 2 · BUILDING</div></div>
+   <div class="grid">
+    <div>
+     <div class="card"><div class="card-head"><div><h2>Your next appointment</h2><small class="muted">Make a plan to be there on time</small></div><button class="linkbtn" data-go="calendar">View calendar →</button></div>
+      <div class="appointment"><div class="datebox"><small>DEC</small><b>02</b><small>WED</small></div><div class="appointment-info"><b>Office visit</b><small>10:00 AM · DeKalb County Court Services</small><div style="margin-top:7px"><span class="tag">Upcoming</span></div></div></div>
+      <div class="reminder">Remember to bring any documents you need to discuss. If something gets in the way, contact your officer as early as possible.</div>
+     </div>
+     <div class="card" style="margin-top:16px"><div class="card-head"><div><h2>My goals</h2><small class="muted">Progress you are working toward</small></div><button class="linkbtn" data-go="progress">See all →</button></div>
+      <div class="goal"><div class="goal-top"><b>Employment plan</b><span>60%</span></div><div class="bar"><span style="width:60%"></span></div></div>
+      <div class="goal"><div class="goal-top"><b>Transportation plan</b><span>35%</span></div><div class="bar"><span style="width:35%"></span></div></div>
+     </div>
+    </div>
+    <div>
+     <div class="card"><h2>A quick reminder</h2><p class="muted" style="font-size:13px;margin:5px 0 0">You have one upcoming appointment. Check your calendar so you know what's next.</p><div class="reminder">Your calendar is here to help you stay organized. If you have a question, reach out to your officer.</div></div>
+     <div class="card" style="margin-top:16px"><div class="card-head"><h2>Resources for you</h2><button class="linkbtn" data-go="resources">View all →</button></div>
+      <div class="resource"><div class="resource-icon">💼</div><div><b>Employment support</b><small>Job search and application help</small></div></div>
+      <div class="resource"><div class="resource-icon">🚌</div><div><b>Transportation</b><small>Local transit and ride resources</small></div></div>
+      <div class="resource"><div class="resource-icon">🏠</div><div><b>Housing resources</b><small>Search and application assistance</small></div></div>
+     </div>
+    </div>
+   </div>
+   <h2 style="font-size:16px;margin:23px 0 0">Quick access</h2>
+   <div class="quick"><button data-go="calendar"><span class="ico">🗓️</span><b>My calendar</b><small>See what's coming up</small></button><button data-go="progress"><span class="ico">🎯</span><b>My progress</b><small>Review your goals</small></button><button data-go="resources"><span class="ico">🤝</span><b>Find resources</b><small>Explore available support</small></button></div>
+  </section>
+  <section class="page" id="calendar"><div class="welcome"><div><div class="eyebrow">STAY ORGANIZED</div><h1>My calendar</h1><p>Your upcoming appointments and important dates.</p></div></div><div class="simple-list">
+   <div class="simple-row"><div class="datebox"><small>DEC</small><b>02</b><small>WED</small></div><div class="grow"><b>Office visit</b><small>10:00 AM · DeKalb County Court Services</small></div><span class="tag">Upcoming</span></div>
+   <div class="simple-row"><div class="datebox"><small>DEC</small><b>09</b><small>WED</small></div><div class="grow"><b>Employment goal check-in</b><small>2:00 PM · Office appointment</small></div><span class="tag">Scheduled</span></div>
+   <div class="simple-row"><div class="datebox"><small>DEC</small><b>16</b><small>WED</small></div><div class="grow"><b>Office visit</b><small>10:00 AM · DeKalb County Court Services</small></div><span class="tag">Scheduled</span></div>
+  </div><p class="empty-note" style="margin-top:15px">This demo shows sample appointments. Calendar changes are not synchronized with a staff account yet.</p></section>
+  <section class="page" id="progress"><div class="welcome"><div><div class="eyebrow">YOUR WORK, YOUR PROGRESS</div><h1>My progress</h1><p>See the goals you are working on and the next steps.</p></div><div class="phase">PHASE 2 · BUILDING</div></div>
+   <div class="card goal-card"><div class="goal-top"><b>Employment plan</b><b>60%</b></div><div class="bar"><span style="width:60%"></span></div><p>Next step: Update your resume and identify two jobs to apply for.</p></div>
+   <div class="card goal-card"><div class="goal-top"><b>Transportation plan</b><b>35%</b></div><div class="bar"><span style="width:35%"></span></div><p>Next step: Review available transit options and plan your appointment route.</p></div>
+   <div class="card"><h2>What progress means here</h2><p class="muted" style="font-size:13px;margin-bottom:0">Progress is about the steps you take, the barriers you work through, and the goals that matter to you. If a plan needs to change, talk with your officer.</p></div>
+  </section>
+  <section class="page" id="resources"><div class="welcome"><div><div class="eyebrow">SUPPORT AND OPPORTUNITY</div><h1>Resources</h1><p>Explore support that may help with your next steps.</p></div></div>
+   <div class="card resource-card"><div class="resource"><div class="resource-icon">💼</div><div class="grow"><b>Employment support</b><small>Job search, resume help and application support</small></div><button class="action secondary" data-info="Employment support">Details</button></div></div>
+   <div class="card resource-card"><div class="resource"><div class="resource-icon">🚌</div><div class="grow"><b>Transportation</b><small>Public transit information and ride resources</small></div><button class="action secondary" data-info="Transportation">Details</button></div></div>
+   <div class="card resource-card"><div class="resource"><div class="resource-icon">🏠</div><div class="grow"><b>Housing resources</b><small>Housing search guidance and application help</small></div><button class="action secondary" data-info="Housing resources">Details</button></div></div>
+   <div class="card resource-card"><div class="resource"><div class="resource-icon">🤝</div><div class="grow"><b>Community support</b><small>Local support services and connection assistance</small></div><button class="action secondary" data-info="Community support">Details</button></div></div>
+   <p class="empty-note">Resource details and referral requests are sample interactions for this prototype.</p>
+  </section>
+  <section class="page" id="reminders"><div class="welcome"><div><div class="eyebrow">IMPORTANT UPDATES</div><h1>Reminders</h1><p>Things you may want to keep in mind.</p></div></div>
+   <div class="simple-list"><div class="simple-row"><div class="resource-icon">🗓️</div><div class="grow"><b>Office visit coming up</b><small>Wednesday, December 2 at 10:00 AM</small></div><span class="tag">New</span></div><div class="simple-row"><div class="resource-icon">🎯</div><div class="grow"><b>Employment plan next step</b><small>Update your resume before your next check-in</small></div></div><div class="simple-row"><div class="resource-icon">🤝</div><div class="grow"><b>Resource support is available</b><small>Explore employment, transportation and housing resources</small></div></div></div>
+   <p class="empty-note" style="margin-top:15px">These are in-app sample reminders. Push notifications and text/email delivery are not enabled in this demo.</p>
+  </section>
+  <div class="footer">CSS NEXT · Client Experience 0.1 · Fictional demonstration data</div>
+ </div>
+</main>
+</div>
+<script>
+const pages=["home","calendar","progress","resources","reminders"];
+function showPage(id){if(!pages.includes(id))return;document.querySelectorAll(".page").forEach(p=>p.classList.toggle("active",p.id===id));document.querySelectorAll(".nav").forEach(n=>n.classList.toggle("active",n.dataset.page===id));window.scrollTo({top:0,behavior:"smooth"});}
+document.querySelectorAll("[data-page]").forEach(b=>b.addEventListener("click",()=>showPage(b.dataset.page)));
+document.querySelectorAll("[data-go]").forEach(b=>b.addEventListener("click",()=>showPage(b.dataset.go)));
+document.querySelectorAll("[data-info]").forEach(b=>b.addEventListener("click",()=>alert(b.dataset.info+"\n\nThis is a sample resource card. The connected referral workflow will be designed and tested in a later POC milestone.")));
+</script>
+</body>
+</html>
